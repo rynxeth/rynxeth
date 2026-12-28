@@ -1,6 +1,8 @@
 # rynx Apps
 
-No releases published yet.
+| App | Description | Download |
+|---|---|---|
+| **rynx VYRA** | Many accounts. One browser. Zero mix-ups. | [Download APK](https://github.com/rynxeth/rynx-VYRA/releases/latest/download/rynx-vyra.apk) |
 
 ---
 
